@@ -1,9 +1,9 @@
 # LightweightStats.jl
 
-[![Build Status](https://github.com/SciML/LightweightStats.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/SciML/LightweightStats.jl/actions/workflows/CI.yml?query=branch%3Amain)
+[![Build Status](https://github.com/SciML/LightweightStats.jl/actions/workflows/Tests.yml/badge.svg)](https://github.com/SciML/LightweightStats.jl/actions/workflows/Tests.yml?query=branch%3Amain)
 [![Coverage](https://codecov.io/gh/SciML/LightweightStats.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/SciML/LightweightStats.jl)
-[![Stable](https://img.shields.io/badge/docs-stable-blue.svg)](https://SciML.github.io/LightweightStats.jl/stable/)
-[![Dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://SciML.github.io/LightweightStats.jl/dev/)
+[![Stable](https://img.shields.io/badge/docs-stable-blue.svg)](https://docs.sciml.ai/LightweightStats/stable/)
+[![Dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://docs.sciml.ai/LightweightStats/dev/)
 
 A lightweight Julia package providing basic statistical functions with minimal dependencies. LightweightStats.jl serves as a lower-dependency alternative to Statistics.jl, implementing the same algorithms but without pulling in additional dependencies.
 
