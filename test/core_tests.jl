@@ -1,4 +1,3 @@
-using LightweightStats
 using Test
 
 using LightweightStats: mean, median, std, var, cov, cor, quantile, middle
